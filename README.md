@@ -39,8 +39,8 @@ collect hearts to recover lives, keep an eye on your score as the game gets hard
 
 ![Game Over](Images/gameover.jpeg)
 
-![Display Issue](Images/tilted due to lines on display.jpeg)
+![Display Issue](Images/tiltedduetolinesondisplay.jpeg)
 
 ---
 
-i journaled and devlogged this project properly on stardance, though i could not ship it there due to some reason: https://youtu.be/XYlErwLlYoA
+i journaled and devlogged this project properly on stardance, though i could not ship it there due to some reason: https://stardance.hackclub.com/projects/7423

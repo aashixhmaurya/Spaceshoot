@@ -1,20 +1,20 @@
 # Spaceshoot
 
-## [Click To Demo](https://youtu.be/XYlErwLlYoA)
+[Click To Demo](https://youtu.be/XYlErwLlYoA)
 
-a space themed endless arcade game for the arduino uno r4 with an ili9341 tft touch display. play as bean a character inspired from stardance, and move left or right to dodge incoming asteroids and survive as long as possible
+a space themed endless arcade game for the arduino uno r4 with an ili9341 tft touch display. You play as bean (stardance reference) and can move left and right to avoid asteroids and live as long as you can
 
-collect hearts to recover lives, keep an eye on your score as the game gets harder and try to beat your highest score. the highest score is saved in eeprom so it stays even after restarting the game.
+you can collect hearts to regain some lives, you also have a score which will increase as you progress and you should aim to score as much as you can (the high score is stored in eeprom).
 
 ## How to Play
 
 - Tap the screen to start the game
-- Touch left side of the screen to move left
+- touching on the left of the screen will move you to the left
 - Touch right to move right
-- Avoid asteroids because every hit will cost one life
-- Hearts appear after every 350 score and can recover your health
-- Every 100 score the game changes its color theme and also becomes little faster
-- Try to survive for as long as possible and make a new high score
+- do not touch any asteroids (you will lose a life for each asteroid you touch)
+- after every 350 score a heart will appear which you can collect to regain some lives
+- after every 100 score the game will change color and become a little bit faster
+- survive as long as you can and set a new high score
 
 ## Hardware Used
 
@@ -31,7 +31,7 @@ collect hearts to recover lives, keep an eye on your score as the game gets hard
 - Random asteroid spawning
 - Simple home screen and game over screen
 
-## Screenshots
+## Images
 
 ![Start Screen](Images/startscrnn.jpeg)
 

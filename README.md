@@ -6,6 +6,18 @@ a space themed endless arcade game for the arduino uno r4 with an ili9341 tft to
 
 you can collect hearts to regain some lives, you also have a score which will increase as you progress and you should aim to score as much as you can (the high score is stored in eeprom).
 
+btw
+components, prices and buying links are in [bom.csv](bom.csv)
+
+
+
+## Wiring And Power
+
+no external wiring needed tbh the tft display sits on top of the arduino headers so zero jumper wires or messy connections
+
+we can configure and flash it and also power it up and play through usb cable using a phone, laptop, pc or powerbank
+
+
 ## How to Play
 
 - Tap the screen to start the game
